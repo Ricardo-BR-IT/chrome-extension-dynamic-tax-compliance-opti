@@ -1,0 +1,26 @@
+{
+  "slug": "chrome-extension-dynamic-tax-compliance-opti",
+  "name": "Dynamic Tax Compliance Optimizer",
+  "platform": "chrome_extension",
+  "niche": "Chrome Web Store (Manifest V3 Side Panel) • Tax Compliance",
+  "pitch_summary": "Reduce tax compliance costs by up to 30% through automated calculations and real-time updates, ensuring your business adheres to local regulations effortlessly.",
+  "price_display": "$149/mo",
+  "actions": [
+    "calculate_tax_liability",
+    "fetch_tax_rates",
+    "generate_tax_compliance_report"
+  ],
+  "sample_payload": {
+    "transaction_amount": 1500,
+    "transaction_currency": "BRL",
+    "business_location": "São Paulo",
+    "tax_category": "e-commerce",
+    "is_exempt": false
+  },
+  "scopes": [
+    "https://www.googleapis.com/auth/userinfo.email",
+    "https://www.googleapis.com/auth/userinfo.profile",
+    "https://www.googleapis.com/auth/spreadsheets"
+  ],
+  "payment_url": "https://buy.stripe.com/aFa5kFfIBcWuggI0VJ9N11e"
+}
